@@ -4,6 +4,8 @@ Belong is a local companion prototype with memory you can inspect, edit, redact,
 delete, or export as ordinary files. The IDE and web app are two ways to work
 with the same companion; neither owns its memory.
 
+For the research behind this prototype, see the [Belong AI overview](https://belongai.pages.dev/) and the [Belonging as Alignment working papers](https://github.com/belong-ai/belonging-as-alignment).
+
 ## What goes where
 
 | Path | Owns |

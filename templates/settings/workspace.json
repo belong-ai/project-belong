@@ -1,0 +1,8 @@
+{
+  "user_name": "",
+  "memory": {
+    "recall_limit": 5,
+    "load_recent_summaries": 3,
+    "load_recent_episodes": 2
+  }
+}

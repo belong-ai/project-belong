@@ -1,0 +1,14 @@
+---
+description: Start and maintain the Belong AI IDE-native companion pack
+alwaysApply: true
+---
+
+This folder is an IDE-native Belong AI companion pack.
+
+At session start, read `AGENT_START_HERE.md`, then use the companion files under `../.memory/companions/<id>/` as transparent memory.
+
+Do not treat memory as hidden state. If memory is changed, name the file changed.
+
+When a user clearly ends a chat, offer to wrap the episode. Save wrapped episodes as one timestamp-named JSON file under `../.memory/companions/<id>/sessions/`, with `meta`, `messages`, and an embedded `summary` in that file.
+
+Keep the companion bounded: do not claim human consciousness, continuous awareness between sessions, or biological feeling.

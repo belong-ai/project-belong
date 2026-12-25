@@ -1,0 +1,29 @@
+# Local runtime and secrets
+/.memory/
+web-prototype/.venv/
+web-prototype/.cursor-sdk/
+web-prototype/.secrets.json
+web-prototype/.secrets.local.json
+web-prototype/runtime_config.json
+web-prototype/runtime_config.local.json
+web-prototype/data/
+belong-workspace/
+memory/companions/
+settings/workspace.json
+settings/workspace.local.json
+settings/.secrets.json
+data/
+.cursor-sdk/
+.secrets.json
+runtime_config.json
+!templates/web-prototype/
+!templates/web-prototype/.secrets.json
+!templates/web-prototype/runtime_config.json
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

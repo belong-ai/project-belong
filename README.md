@@ -4,6 +4,13 @@ Belong is a local companion prototype with memory you can inspect, edit, redact,
 delete, or export as ordinary files. The IDE and web app are two ways to work
 with the same companion; neither owns its memory.
 
+For the research behind this prototype, see the Belong AI overview and the
+Belonging as Alignment working papers.
+
+Overview: <https://belongai.pages.dev/>
+
+Papers: <https://github.com/belong-ai/belonging-as-alignment>
+
 ## What goes where
 
 | Path | Owns |
@@ -61,10 +68,21 @@ not in templates.
 
 ## Start the web app
 
+Python 3.10 or newer is required.
+
 On Windows, run
 [run_belong_prototype.bat](web-prototype/run_belong_prototype.bat).
-The launcher creates a local virtual environment, installs dependencies,
-and opens <http://127.0.0.1:8790>.
+
+On macOS or Linux, run:
+
+```sh
+cd web-prototype
+chmod +x run_belong_prototype.sh
+./run_belong_prototype.sh
+```
+
+The launcher creates a local virtual environment, installs dependencies, starts
+the server, and opens <http://127.0.0.1:8790>.
 
 Use **Companion** to open an existing companion or create one. Use **Chat** to
 talk, **Memory** to inspect or edit transparent files, **Profile** for the
@@ -86,10 +104,10 @@ If Cursor / Grok Build is disabled or has no key, the app uses the explicitly
 selected provider JSON. Supported values include:
 
 ```json
-{"provider":"anthropic","model":"claude-sonnet-4-5","api_key_env":"ANTHROPIC_API_KEY"}
-{"provider":"xai","model":"grok-4","api_key_env":"XAI_API_KEY"}
-{"provider":"google","model":"gemini-2.5-pro","api_key_env":"GEMINI_API_KEY"}
-{"provider":"openai","model":"gpt-4.1","api_key_env":"OPENAI_API_KEY"}
+{"provider":"anthropic","model":"claude-sonnet-5-6","api_key_env":"ANTHROPIC_API_KEY"}
+{"provider":"xai","model":"grok-4.7","api_key_env":"XAI_API_KEY"}
+{"provider":"google","model":"gemini-4-carbon","api_key_env":"GEMINI_API_KEY"}
+{"provider":"openai","model":"gpt-6.3-astra","api_key_env":"OPENAI_API_KEY"}
 {"provider":"local","base_url":"http://127.0.0.1:1234/v1","model":"local-model"}
 {"provider":"custom","base_url":"https://example.com/v1","model":"model-id","api_key_env":"PROVIDER_API_KEY"}
 ```
@@ -140,4 +158,4 @@ the whole working folder.
 
 `web-prototype/tests/` checks the web app's settings, credentials, chat, and
 wrap against a temporary workspace. It is not needed to run either interface.
-From the project root, run `py -3 -m unittest discover -s web-prototype/tests -v`.
+From the project root, run `python -m unittest discover -s web-prototype/tests -v`.

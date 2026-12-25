@@ -27,7 +27,7 @@ Do not save secrets unless the user explicitly wants them stored.
     "title": "<short title>",
     "created_at": "<iso timestamp>",
     "updated_at": "<iso timestamp>",
-    "wrapped_at": "<iso timestamp>",
+    "wrapped_at": "<iso timestamp>"
   },
   "messages": [],
   "summary": "<concise summary>"

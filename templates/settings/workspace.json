@@ -1,7 +1,7 @@
 {
   "user_name": "",
   "memory": {
-    "recall_limit": 5,
+    "recall_limit": 8,
     "load_recent_summaries": 3,
     "load_recent_episodes": 2
   }

@@ -7,13 +7,20 @@ if not exist ".venv\Scripts\python.exe" (
   echo Creating local virtual environment...
   py -3 -m venv .venv
   if errorlevel 1 (
-    echo Failed to create venv. Make sure Python is installed and available as py -3.
+    echo Failed to create venv. Make sure Python 3.10 or newer is installed and available as py -3.
     pause
     exit /b 1
   )
 )
 
 call ".venv\Scripts\activate.bat"
+
+python -c "import sys; raise SystemExit(0 if sys.version_info >= (3, 10) else 1)"
+if errorlevel 1 (
+  echo Python 3.10 or newer is required.
+  pause
+  exit /b 1
+)
 
 python -m pip install --upgrade pip >nul
 if exist "requirements.txt" (

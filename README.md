@@ -159,3 +159,6 @@ the whole working folder.
 `web-prototype/tests/` checks the web app's settings, credentials, chat, and
 wrap against a temporary workspace. It is not needed to run either interface.
 From the project root, run `python -m unittest discover -s web-prototype/tests -v`.
+
+## License
+You may run and modify this prototype locally for personal evaluation. See [LICENSE](LICENSE).

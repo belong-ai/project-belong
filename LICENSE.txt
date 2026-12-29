@@ -1,0 +1,7 @@
+Copyright (c) 2026 Kwun Ho Chan (Alex Chan), Belong AI. All rights reserved.
+
+You may clone, run, and locally modify this prototype for personal, non-commercial evaluation and feedback.
+
+You may not redistribute, commercially use, rehost, or incorporate it into another product without written permission, except for the viewing and forking permitted by GitHub's Terms of Service.
+
+This software is experimental and provided "as is", without warranty of any kind.
